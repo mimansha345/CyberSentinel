@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+data/uploads/*
+!data/uploads/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+spark-warehouse/
+metastore_db/
+derby.log
